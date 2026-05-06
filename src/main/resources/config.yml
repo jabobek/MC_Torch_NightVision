@@ -1,0 +1,5 @@
+# Config for MinicraftTorchNV
+# Default settings
+database-file: "database.db"
+permission: "minicrafttorchnv.use"
+check-interval-ticks: 20

@@ -1,0 +1,7 @@
+# Lang for MinicraftTorchNV
+# Prefixes and messages
+prefix: "&6&lTORCH &f• "
+no-permission: "&eThis feature is only available for &a&lVIP&e and higher ranks."
+toggle-on: "&eNight Vision while holding a torch has been &aenabled&e."
+toggle-off: "&eNight Vision while holding a torch has been &cdisabled&e."
+first-use: "&eSince you have a &a&lVIP &eor higher rank, Night Vision has been enabled for you. This feature activates automatically when you hold a torch or wear it on your head via &b/hat&e. You can disable this feature using &b/torchvision&e."

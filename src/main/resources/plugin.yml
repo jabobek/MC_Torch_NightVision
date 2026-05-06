@@ -1,0 +1,8 @@
+name: MinicraftTorchNV
+version: '${project.version}'
+main: cz.minicraft.minicrafttorchnv.MinicraftTorchNV
+api-version: '1.21'
+commands:
+  torchvision:
+    description: Toggles Night Vision when holding a torch.
+    usage: /torchvision
